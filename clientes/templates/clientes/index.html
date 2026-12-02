@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Veterinaria - Tu sitio para encontrar medicamentos</title>
+    <link rel="stylesheet" href="estilos.css">
+    <link rel="stylesheet" href="boxicons.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+</head>
+
+<body>
+    <header>
+        <img src="huellitas.jpeg" alt="Logo VeterinariaVer" height="90" style="vertical-align: middle; margin-right: 20px; mix-blend-mode: multiply;">
+        <a href="#" class="logo">veterinariaVer</a>
+        <nav>
+
+            <div class="menu">
+
+                <a href="#home">Inicio</a>
+                <a href="#Veterinaria">Veterinaria</a>
+                <a href="#atencion">Atención</a>
+                <a href="#referencias">Referencias</a>
+                <a href="#contacto">Contacto</a>
+
+            </div>
+
+        </nav>
+
+        <div class="menu2">
+            <a href="#"><i class='bx bxl-instagram-alt'></i></a>
+            <a href="#"><i class='bx bxl-facebook-alt'></i></a>
+            <div class="bx bx-menu" id="menu-icon"></div>
+
+        </div>
+    </header>
+    <section class="hero" id="home">
+        <div class="hero-text">
+            <h5 id="typed">Encuentra</h5>
+            <h1>tu veterinaria</h1>
+            <p>Encuentra a tu veterinaria de Acayucan
+                <br>
+                Descubre que veterinarias están contratando
+            </p>
+            <a href="#" class="btn">Crea tu cuenta</a>
+
+        </div>
+
+    </section>
+    <section class="columnas" id="Veterinaria">
+        <div class="col-content">
+        <div data-aos="zoom-in-up" class="row">
+        <div class="row-img">
+
+        <img src="img/perrito.jpeg" alt="Perrito">
+        </div>
+
+                <h4>Veterinarias más buscadas</h4>
+
+            </div>
+            <div data-aos="zoom-in-down" class="row">
+            <div class="row-img">
+                <img src="img/logovetehuellitas.jpeg" alt="Logo Veterinaria Huellitas">
+
+                </div>
+
+                <h4>Veterinarias con más ofertas</h4>
+
+            </div>
+            <div data-aos="zoom-in-left" class="row">
+                <div class="row-img">
+                    <img src="img/medica.jpeg" alt="Médica veterinaria">
+                </div>
+                <h4>Veterinarias con más ofertas</h4>
+
+            </div>
+        </div>
+    </section>
+    <section class="aviso" id="atencion">
+        <div data-aos="flip-left" class="aviso-img">
+           <img src="img/feliz.jpeg" alt="Mascota feliz">
+        </div>
+        <div class="aviso-text">
+
+            <h5>Recluta a tus mejores empleados</h5>
+            <h2>Publica tus vacantes</h2>
+            <p>Publica tus vacantes y encuentra a los mejores.</p>
+            <a href="#" class="btn">Publica tu vacante</a>
+
+        </div>
+
+    </section>
+    <section class="referencias" id="referencias">
+        <h2>Referencias</h2>
+        <p>Información consultada para la elaboración de este sitio web:</p>
+        <ul>
+        <li>Información sobre servicios y atención veterinaria.</li>
+        <li>Información relacionada con el cuidado de mascotas.</li>
+        <li>Material proporcionado en clase para el desarrollo del sitio web.</li>
+        </ul>
+
+    </section>
+    <section class="contacto-seccion" id="contacto">
+
+        <h2>Contacto</h2>
+        <p>Si tienes alguna duda, puedes enviarnos un mensaje.</p>
+        <form class="form-contacto" id="formularioContacto">
+
+            <div class="form-grupo">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+
+            </div>
+            <div class="form-grupo">
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com">
+
+            </div>
+            <div class="form-grupo">
+                <label for="mensaje">Mensaje:</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Escribe tu mensaje"></textarea>
+
+            </div>
+            <button type="submit" class="btn-enviar">Enviar</button>
+        </form>
+
+    </section>
+    <section>
+    <div class="categorias">
+        <!-- Slider main container -->
+        <div class="swiper">
+            <!-- Additional required wrapper -->
+            <div class="swiper-wrapper">
+                
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <article class="categoria-veterinaria">
+                        <img class="cat-gatito-imagen" src="img/meve.jpg" alt="Consulta Veterinaria">
+                        <!-- Las letras dentro de este div quedarán flotando sobre la imagen -->
+                        <div class="categoria-veterinaria-content">
+                            <h3>Consultas Generales</h3>
+                            <p>Cuidado integral para la salud y bienestar de tu mascota.</p>
+                            <a href="#" class="categoria-veterinaria-link">Leer más</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <article class="categoria-veterinaria">
+                        <img class="cat-gatito-imagen" src="img/imagen1.jpeg" alt="Vacunación">
+                        <div class="categoria-veterinaria-content">
+                            <h3>Vacunación y Desparasitación</h3>
+                            <p>Protege a tu amigo de enfermedades con nuestro esquema completo.</p>
+                            <a href="#" class="categoria-veterinaria-link">Ver calendario</a>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                    <article class="categoria-veterinaria">
+                        <img class="cat-gatito-imagen" src="img/images1.jpeg" alt="Urgencias">
+                        <div class="categoria-veterinaria-content">
+                            <h3>Urgencias 24/7</h3>
+                            <p>Estamos disponibles en cualquier momento para atender a tu mascota.</p>
+                            <a href="#" class="categoria-veterinaria-link">Contactar ahora</a>
+                        </div>
+                    </article>
+                </div>
+
+            </div>
+
+            <!-- If we need pagination -->
+            <div class="swiper-pagination"></div>
+            
+            <!-- If we need scrollbar -->
+            <div class="swiper-scrollbar"></div>
+            
+            <!-- If we need navigation buttons -->
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-button-next"></div>
+        </div>
+    </div>
+</section>
+
+<!-- Scripts (Mantenlos al final del body) -->
+<script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script src="js/script.js"></script> <!-- Asegúrate de inicializar Swiper aquí -->
+<script>
+    AOS.init();
+</script>
