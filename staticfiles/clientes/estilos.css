@@ -6,21 +6,21 @@
     font-family: 'Zilla';
     src: url('fuentes/Zilla-Slab-Regular.ttf');
     font-style: normal;
-    font-weight: bold;
+    font-weight: 400;
 }
 
 @font-face {
     font-family: 'Zilla';
     src: url('fuentes/Zilla-Slab-Bold.ttf');
     font-style: normal;
-    font-weight: 300;
+    font-weight: 700;
 }
 
 @font-face {
     font-family: 'RobotoSlab';
     src: url('fonts/RobotoSlab-Bold.woff2');
     font-style: normal;
-    font-weight: bold;
+    font-weight: 700;
 }
 
 @font-face {
@@ -29,7 +29,6 @@
     font-style: normal;
     font-weight: 300;
 }
-
 body {
     margin: 0;
     font-family: 'Zilla', sans-serif;
