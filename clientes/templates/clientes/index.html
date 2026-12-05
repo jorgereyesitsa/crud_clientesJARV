@@ -2,16 +2,15 @@
 
 <html lang="es">
 
-
-
 <head>
 
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Veterinaria - Tu sitio para encontrar medicamentos</title>
-    <link rel="stylesheet" href="estilos.css">
-    <link rel="stylesheet" href="boxicons.min.css">
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'clientes/estilos.css' %}">
+    <link rel="stylesheet" href="{% static 'clientes/boxicons.min.css' %}">
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
 
@@ -19,7 +18,7 @@
 
 <body>
     <header>
-        <img src="huellitas.jpeg" alt="Logo VeterinariaVer" height="90" style="vertical-align: middle; margin-right: 20px; mix-blend-mode: multiply;">
+        <img src="{% static 'clientes/img/huellitas.jpeg' %}" alt="Logo VeterinariaVer" height="90" style="vertical-align: middle; margin-right: 20px; mix-blend-mode: multiply;">
         <a href="#" class="logo">veterinariaVer</a>
         <nav>
 
@@ -60,7 +59,7 @@
         <div data-aos="zoom-in-up" class="row">
         <div class="row-img">
 
-        <img src="img/perrito.jpeg" alt="Perrito">
+        <img src="{% static 'clientes/img/perrito.jpeg' %}" alt="Perrito">
         </div>
 
                 <h4>Veterinarias más buscadas</h4>
@@ -68,7 +67,7 @@
             </div>
             <div data-aos="zoom-in-down" class="row">
             <div class="row-img">
-                <img src="img/logovetehuellitas.jpeg" alt="Logo Veterinaria Huellitas">
+                <img src="{% static 'clientes/img/logovetehuellitas.jpeg' %}" alt="Logo Veterinaria Huellitas">
 
                 </div>
 
@@ -77,7 +76,7 @@
             </div>
             <div data-aos="zoom-in-left" class="row">
                 <div class="row-img">
-                    <img src="img/medica.jpeg" alt="Médica veterinaria">
+                    <img src="{% static 'clientes/img/medica.jpeg' %}" alt="Médica veterinaria">
                 </div>
                 <h4>Veterinarias con más ofertas</h4>
 
@@ -86,7 +85,7 @@
     </section>
     <section class="aviso" id="atencion">
         <div data-aos="flip-left" class="aviso-img">
-           <img src="img/feliz.jpeg" alt="Mascota feliz">
+           <img src="{% static 'clientes/img/feliz.jpeg' %}" alt="Mascota feliz">
         </div>
         <div class="aviso-text">
 
@@ -143,7 +142,7 @@
                 <!-- Slide 1 -->
                 <div class="swiper-slide">
                     <article class="categoria-veterinaria">
-                        <img class="cat-gatito-imagen" src="img/meve.jpg" alt="Consulta Veterinaria">
+                        <img class="cat-gatito-imagen" src="{% static 'clientes/img/meve.jpg' %}" alt="Consulta Veterinaria">
                         <!-- Las letras dentro de este div quedarán flotando sobre la imagen -->
                         <div class="categoria-veterinaria-content">
                             <h3>Consultas Generales</h3>
@@ -156,7 +155,7 @@
                 <!-- Slide 2 -->
                 <div class="swiper-slide">
                     <article class="categoria-veterinaria">
-                        <img class="cat-gatito-imagen" src="img/imagen1.jpeg" alt="Vacunación">
+                        <img class="cat-gatito-imagen" src="{% static 'clientes/img/imagen1.jpeg' %}" alt="Vacunación">
                         <div class="categoria-veterinaria-content">
                             <h3>Vacunación y Desparasitación</h3>
                             <p>Protege a tu amigo de enfermedades con nuestro esquema completo.</p>
@@ -168,7 +167,7 @@
                 <!-- Slide 3 -->
                 <div class="swiper-slide">
                     <article class="categoria-veterinaria">
-                        <img class="cat-gatito-imagen" src="img/images1.jpeg" alt="Urgencias">
+                        <img class="cat-gatito-imagen" src="{% static 'clientes/img/images1.jpeg' %}" alt="Urgencias">
                         <div class="categoria-veterinaria-content">
                             <h3>Urgencias 24/7</h3>
                             <p>Estamos disponibles en cualquier momento para atender a tu mascota.</p>
@@ -196,7 +195,10 @@
 <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-<script src="js/script.js"></script> <!-- Asegúrate de inicializar Swiper aquí -->
+<script src="{% static 'clientes/js/script.js' %}"></script> <!-- Asegúrate de inicializar Swiper aquí -->
 <script>
     AOS.init();
 </script>
+</body>
+
+</html>
