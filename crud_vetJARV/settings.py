@@ -44,13 +44,9 @@ INSTALLED_APPS = [
 
 MIDDLEWARE = [
     'django.middleware.security.SecurityMiddleware',
-    'whitenoise.middleware.WhiteNoiseMiddleware',
+    'whitenoise.middleware.WhiteNoiseMiddleware', # <-- Debe estar aquí
     'django.contrib.sessions.middleware.SessionMiddleware',
-    'django.middleware.common.CommonMiddleware',
-    'django.middleware.csrf.CsrfViewMiddleware',
-    'django.contrib.auth.middleware.AuthenticationMiddleware',
-    'django.contrib.messages.middleware.MessageMiddleware',
-    'django.middleware.clickjacking.XFrameOptionsMiddleware',
+    # ... los demás middlewares
 ]
 
 ROOT_URLCONF = 'crud_vetJARV.urls'
@@ -127,13 +123,26 @@ USE_TZ = True
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/6.1/howto/static-files/
 
+# Static files (CSS, JavaScript, Images)
 STATIC_URL = '/static/'
+
+# ¡Esto va afuera del IF!
+STATICFILES_DIRS = [
+    os.path.join(BASE_DIR, 'clientes', 'static'),
+]
+
 if not DEBUG:
-    STATIC_ROOT = os.path.join(BASE_DIR,'staticfiles')
-    STATICFILES_STORAGE ='whitenoise.storage.CompressedManifestStaticFilesStorage'
-    STATICFILES_DIRS=[
-        os.path.join(BASE_DIR,'clientes','static')
-    ]
+    STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
+    
+    # Configuración moderna para Django
+    STORAGES = {
+        "default": {
+            "BACKEND": "django.core.files.storage.FileSystemStorage",
+        },
+        "staticfiles": {
+            "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
+        },
+    }
 
 
 # Email
